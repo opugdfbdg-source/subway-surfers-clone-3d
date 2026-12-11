@@ -1,0 +1,37 @@
+# Unity Project .gitignore
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Aa]ssets/[Aa]ssetStoreTools*
+
+# Visual Studio / VS Code
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Unity generated
+*.meta
+!Assets/**/*.meta
+ProjectSettings/
+Assets/Plugins/
+Assets/Standard Assets/
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Build output
+*.apk
+*.aab
+*.exe
+*.app
